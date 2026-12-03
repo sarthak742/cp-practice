@@ -1,3 +1,3 @@
 def format_money(amount):
-    x = f"₹{amount:.2f}"
+    x = f"rs{amount:.2f}"
     return x
