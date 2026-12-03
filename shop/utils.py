@@ -1,3 +1,3 @@
-def format_money(amount):
-    x = f"₹{amount:.2f}"
+def format_money(amt):
+    x = f"₹{amt:.3f}"
     return x
