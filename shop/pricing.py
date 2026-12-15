@@ -6,5 +6,5 @@ def apply_discount(price):
     discount_amount = (price * discount) / 100
     if discount_amount < 0:
         discount_amount = 0
-    final_price = price - discount_amount
+    final_price = price * (100 - discount) / 100
     return final_price
