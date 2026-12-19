@@ -1,6 +1,6 @@
 prices = {"apple":30 , "bread":45}
 def get_price(item):
-    return prices[item]
+    return prices[item]*100
 def apply_discount(price):
     discount = 10
     discount_amount = (price * discount) / 100

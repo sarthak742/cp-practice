@@ -8,9 +8,9 @@ def test_format_money():
 def test_get_stock():
     assert get_stock("apple") == 30
 def test_get_price():   
-    assert get_price("bread") == 45
+    assert get_price("bread") == 4500
 def test_apply_discount():
     assert apply_discount(100) == 90.0
 def test_total():
     cart = ["apple", "bread"]
-    assert total(cart) == 67.5
+    assert total(cart) == 6750.0
