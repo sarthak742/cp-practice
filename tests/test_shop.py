@@ -10,7 +10,7 @@ def test_get_stock():
 def test_get_price():   
     assert get_price("bread") == 45
 def test_apply_discount():
-    assert apply_discount(100) == 90.0
+    assert apply_discount(200) == 180.0
 def test_total():
     cart = ["apple", "bread"]
     assert total(cart) == 67.5
