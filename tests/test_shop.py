@@ -6,7 +6,7 @@ from shop.pricing import get_price, apply_discount
 def test_format_money():
     assert format_money(3) == "₹3.00"
 def test_get_stock():
-    assert get_stock("apple") == 30
+    assert get_stock("bread") == 45
 def test_get_price():   
     assert get_price("bread") == 45
 def test_apply_discount():
